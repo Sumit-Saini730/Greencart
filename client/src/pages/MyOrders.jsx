@@ -11,6 +11,7 @@ function MyOrders() {
         try {
             const {data} = await api.get("/api/order/user-orders");
             if (data.success) {
+                console.log(data);
                 setMyOrders(data.orders);
             }
         } catch (error) {
@@ -33,7 +34,7 @@ function MyOrders() {
                 <div key={index} className='border border-gray-300 rounded-lg mb-10 p-4 py-5 max-w-4xl'>
                     <p className='flex justify-between md:items-center text-gray-400 md:font-medium max-md:flex-col'>
                         <span>OrderId : {order._id}</span>
-                        <span>Payment : {order.paymentType}</span>
+                        <span>Payment : {order.paymentMethod}</span>
                         <span>Total Amount : {currency}{order.amount}</span>
                     </p>
                     {order.items.map((item, index) => (

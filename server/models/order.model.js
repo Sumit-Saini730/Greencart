@@ -28,7 +28,7 @@ const orderSchema = new mongoose.Schema({
     }],
     paymentMethod: {
         type: String,
-        enum: ["COD","Stripe", "CARD", "UPI"],
+        enum: ["COD","Stripe", "CARD", "UPI", "Online"],
         required: true
     },
     paymentResult: {

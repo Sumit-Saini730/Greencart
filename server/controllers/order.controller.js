@@ -142,7 +142,7 @@ export const placeOrderStripe = async (req, res) => {
             userId,
             items: orderItems,
             address: addressId,
-            paymentMethod: "Stripe",
+            paymentMethod: "Online",
             amount: totalAmount,
             status: "Pending"
         })

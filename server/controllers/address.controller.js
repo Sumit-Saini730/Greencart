@@ -31,9 +31,10 @@ export const getAddress = async (req, res) => {
         const addresses = await Address.find({userId});
 
         if(addresses.length === 0) {
-            return res.status(404).json({
-                success: false,
-                message: "Address not found"
+            return res.status(200).json({
+                success: true,
+                message: "Address not found",
+                addresses: []
             })
         }
 

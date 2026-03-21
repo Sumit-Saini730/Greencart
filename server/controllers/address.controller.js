@@ -16,7 +16,7 @@ export const addAddress = async (req, res) => {
             address: addedAddress
         })
     } catch (error) {
-        console.log(error.message);
+        // console.log(error.message);
         return res.status(500).json({
             success: false,
             message: error.message
@@ -43,7 +43,7 @@ export const getAddress = async (req, res) => {
             addresses
         })
     } catch (error) {
-        console.log(error.message);
+        // console.log(error.message);
         return res.status(500).json({
             success: false,
             message: error.message

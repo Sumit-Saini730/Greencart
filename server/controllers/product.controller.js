@@ -41,7 +41,7 @@ export const addProduct = async (req, res) => {
             message: "Product added successfully"
         })
     } catch (error) {
-        console.log(error.message);
+        // console.log(error.message);
         return res.status(500).json({
             success: false,
             message: error.message
@@ -105,7 +105,7 @@ export const getProducts = async (req, res) => {
             currentPage: pageNum,
         });
     } catch (error) {
-        console.log(error.message);
+        // console.log(error.message);
         return res.status(500).json({
             success: false,
             message: error.message,
@@ -134,7 +134,7 @@ export const getCartProducts = async (req, res) => {
             cartProducts
         })
     } catch (error) {
-        console.log(error.message);
+        // console.log(error.message);
         return res.status(500).json({
             success: false,
             message: error.message,
@@ -158,7 +158,7 @@ export const getProductById = async (req, res) => {
             product
         })
     } catch (error) {
-        console.log(error.message);
+        // console.log(error.message);
         return res.status(500).json({
             success: false,
             message: error.message
@@ -187,7 +187,7 @@ export const geProductBySlug = async (req, res) => {
             relatedProducts
         })
     } catch (error) {
-        console.log(error.message);
+        // console.log(error.message);
         return res.status(500).json({
             success: false,
             message: error.message
@@ -215,7 +215,7 @@ export const getSellerProductList = async (req, res) => {
         });
 
     } catch (error) {
-        console.error(error.message);
+        // console.error(error.message);
         return res.status(500).json({
             success: false,
             message: error.message,
@@ -271,7 +271,7 @@ export const getAdminProductList = async (req, res) => {
             currentPage: pageNum,
         });
     } catch (error) {
-        console.log(error.message);
+        // console.log(error.message);
         return res.status(500).json({
             success: false,
             message: error.message,
@@ -290,7 +290,7 @@ export const toggleStock = async (req, res) => {
             message: "Stock updated successfully"
         })
     } catch (error) {
-        console.log(error.message);
+        // console.log(error.message);
         return res.status(500).json({
             success: false,
             message: error.message
@@ -319,7 +319,7 @@ export const searchProducts = async (req, res) => {
         })
 
     } catch (error) {
-        console.log(error.message);
+        // console.log(error.message);
         return res.status(500).json({
             success: false,
             message: error.message

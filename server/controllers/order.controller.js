@@ -79,7 +79,7 @@ export const placeOrderCOD = async (req, res) => {
         })
 
     } catch (error) {
-        console.log(error.message);
+        // console.log(error.message);
         return res.status(500).json({
             success: false,
             message: error.message
@@ -209,7 +209,7 @@ export const getUserOrders = async (req, res) => {
             orders
         })
     } catch (error) {
-        console.log(error.message);
+        // console.log(error.message);
         return res.status(500).json({
             success: false,
             message: error.message
@@ -243,7 +243,7 @@ export const getSellerOrders = async (req, res) => {
             orders
         })
     } catch (error) {
-        console.log(error.message);
+        // console.log(error.message);
         return res.status(500).json({
             success: false,
             message: error.message

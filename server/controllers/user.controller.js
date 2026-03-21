@@ -54,7 +54,7 @@ export const register = async (req, res) => {
             }
         })
     } catch (error) {
-        console.log(error.message);
+        // console.log(error.message);
         res.status(500).json({
             success: false,
             message: error.message
@@ -114,7 +114,7 @@ export const login = async (req, res) => {
         })
     }
     catch (error) {
-        console.log(error.message);
+        // console.log(error.message);
         res.status(500).json({
             success: false,
             message: error.message
@@ -135,7 +135,7 @@ export const logout = async (req, res) => {
             message: "User logged out successfully"
         })
     } catch (error) {
-        console.log(error.message);
+        // console.log(error.message);
         res.status(500).json({
             success: false,
             message: error.message
@@ -152,7 +152,7 @@ export const getCurrentUser = async (req, res) => {
             user: req.user
         })
     } catch (error) {
-        console.log(error.message);
+        // console.log(error.message);
         res.status(500).json({
             success: false,
             message: error.message
@@ -194,7 +194,7 @@ export const forgotPassword = async (req, res) => {
             message: "Email sent for password reset"
         })
     } catch (error) {
-        console.log(error.message);
+        // console.log(error.message);
         res.status(500).json({
             success: false,
             message: error.message
@@ -236,7 +236,7 @@ export const verifyOtp = async (req, res) => {
             message: "OTP verified successfully"
         })
     } catch (error) {
-        console.log(error.message);
+        // console.log(error.message);
         res.status(500).json({
             success: false,
             message: error.message
@@ -272,7 +272,7 @@ export const resetPassword = async (req, res) => {
             message: "Password reset successfully"
         })
     } catch (error) {
-        console.log(error.message);
+        // console.log(error.message);
         res.status(500).json({
             success: false,
             message: error.message
